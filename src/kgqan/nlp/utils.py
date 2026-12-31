@@ -6,7 +6,7 @@ KGQAn: Natural Language Platform to Query Knowledge bases
 ___lab__ = "CoDS Lab"
 __copyright__ = "Copyright 2020-29, GINA CODY SCHOOL OF ENGINEERING AND COMPUTER SCIENCE, CONCORDIA UNIVERSITY"
 __credits__ = ["CoDS Lab"]
-__license__ = "GPL"
+__license__ = "Apache-2.0"
 __version__ = "0.0.1"
 __maintainer__ = "CODS Lab"
 __email__ = "essam.mansour@concordia.ca"
