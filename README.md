@@ -1,13 +1,14 @@
- KGQAn - A Universal Question-Answering Platform for Knowledge Graphs 
- ---
- - - - - -
+# KGQAn: A Universal Question-Answering Platform for Knowledge Graphs
 
-Abstract
--------
-Knowledge from diverse application domains is organized as knowledge graphs (KGs) that are stored in RDF engines accessible in the web via SPARQL endpoints. Expressing a well-formed SPARQL query requires information about the graph structure and the exact URIs of its components, which is impractical for the average user. Question answering (QA) systems assist by translating natural language questions to SPARQL. Existing QA systems are typically based on application-specific human-curated rules, or require prior information, expensive pre-processing and model adaptation for each targeted KG. Therefore, they are hard to generalize to a broad set of applications and KGs. In this paper, we propose KGQAn, a universal QA system that does not need to be tailored to each target KG. Instead of curated rules, KGQAn introduces a novel formalization of question understanding as a text generation problem to convert a question into an intermediate abstract representation via a neural sequence-to-sequence model. We also develop a just-in-time linker that maps at query time the abstract representation to a SPARQL query for a specific KG, using only the publicly accessible APIs and the existing indices of the RDF store, without requiring any pre-processing. Our experiments with several real KGs demonstrate that KGQAn is easily deployed and outperforms by a large margin the state-of-the-art in terms of quality of answers and processing time, especially for arbitrary KGs, unseen during the training.
-![GitHub Logo](logo/KGQAn%20Architecture.png)
+KGQAn answers natural language questions over any knowledge graph that has a SPARQL endpoint. It needs no pre-processing and no adaptation for a new graph. It converts the question into an abstract representation, links it to the graph at query time, and generates a SPARQL query.
 
-This repository is dedicated to our paper titled "A Universal Question-Answering Platform for Knowledge Graphs" published in SIGMOD 2023. The full paper can be accessed [here](https://dl.acm.org/doi/10.1145/3588911).
+**Paper:** [A Universal Question-Answering Platform for Knowledge Graphs](https://doi.org/10.1145/3588911), SIGMOD 2023. [arXiv](https://arxiv.org/abs/2303.00595)
+
+**Main result:** On knowledge graphs unseen during training, KGQAn reaches an F1 score of 54.79 on DBLP and 50.05 on MAG. The best of the other systems, EDGQA, reaches 8.00 and 4.00.
+
+[Run with Docker](docker_run.md) | [Installation](#installation) | [Reproduce the paper](reproducability/Instructions.md) | [Citation](#citing-our-work)
+
+![KGQAn architecture](logo/KGQAn%20Architecture.png)
 
 ## Availability and Reproducibility
 
