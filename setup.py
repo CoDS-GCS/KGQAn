@@ -23,7 +23,7 @@ setuptools.setup(
         'Intended Audience :: Developers',
         'Topic :: Knowledge Graph :: Natural Language Interface',
         "Programming Language :: Python :: 3.7",
-        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License",
         "Operating System :: OS Independent",
     ],
     python_requires='>=3.7',
